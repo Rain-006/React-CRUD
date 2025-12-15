@@ -1,0 +1,16 @@
+{
+  "orders": [
+    {
+      "id": "2",
+      "product": "Phone",
+      "price": 800,
+      "quantity": 2
+    },
+    {
+      "id": "6885",
+      "product": "AirPods",
+      "price": 6000,
+      "quantity": 4
+    }
+  ]
+}
