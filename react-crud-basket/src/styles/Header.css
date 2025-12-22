@@ -1,0 +1,31 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #1e1e2f;
+  color: white;
+}
+
+.logo {
+  margin: 0;
+}
+
+.header nav a,
+.header .auth a {
+  margin-right: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.header nav a:hover {
+  text-decoration: underline;
+}
+
+.header button {
+  background: #ff5252;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  cursor: pointer;
+}

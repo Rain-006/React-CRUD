@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { api } from "../services/api";
 import { Link } from "react-router-dom";
+import "../styles/Basket.css";
+
 
 export default function BasketList() {
   const [orders, setOrders] = useState([]);
